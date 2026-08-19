@@ -1,0 +1,14 @@
+# ...existing code...
+pymupdf>=1.22
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.5
+seaborn>=0.12
+langchain-core>=0.2
+langchain-text-splitters>=0.0
+langchain-huggingface>=0.0
+sentence-transformers>=2.2
+weaviate-client>=3.0
+langchain-ollama>=0.0
+# Optional: pin exact versions if you need reproducible installs.
+```// filepath: d:\mingw64\MVSC Projects\DAR_IT_Training\Local_RAG_Project\requirements-local-rag.txt

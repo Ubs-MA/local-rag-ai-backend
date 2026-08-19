@@ -1,0 +1,37 @@
+# Environment variables
+.env
+
+# Node
+node_modules/
+
+# Build output
+dist/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Local data / generated files
+# Uncomment if `data/` contains generated/private data:
+# data/
